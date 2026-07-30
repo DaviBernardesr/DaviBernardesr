@@ -29,6 +29,9 @@ Nos projetos pessoais mexo bastante com automação em Python.
 <details>
 <summary>Projetos acadêmicos</summary>
 
+- **[RideFleet](https://github.com/DaviBernardesr/ridefleet-grupo-sin142-grupo4)** — sistemas distribuídos: serviço com leilões via webhook, locks distribuídos e observabilidade, em grupo (Python/FastAPI, Vue 3, PostgreSQL, RabbitMQ, Docker)
+- **[Theory-of-Computation](https://github.com/DaviBernardesr/Theory-of-Computation)** — autômatos finitos (AFD/AFN), conversão e minimização, e máquina de Turing (Python)
+- **[Caca-Fantasma](https://github.com/DaviBernardesr/Caca-Fantasma)** — busca de caminhos em labirinto com BFS, DFS e Dijkstra, visualizado com Allegro 5 (C++)
 - **[PacMan](https://github.com/DaviBernardesr/PacMan)** — Pac-Man com orientação a objetos (C++)
 - **[Controlador-Financeiro](https://github.com/DaviBernardesr/Controlador-Financeiro)** — gestão de débitos, créditos e saldo (C++)
 - **[Projeto-de-Algoritmos](https://github.com/DaviBernardesr/Projeto-de-Algoritmos)** — comparação de algoritmos de ordenação (C++)
