@@ -2,13 +2,13 @@
 
 Desenvolvedor full-stack, back-end em Java/Spring Boot e front em Angular/React. Sistemas de Informação pela UFV, Campus Rio Paranaíba.
 
-📫 [davibernardesmoto@gmail.com](mailto:davibernardesmoto@gmail.com)
+[davibernardesmoto@gmail.com](mailto:davibernardesmoto@gmail.com) · [LinkedIn](https://www.linkedin.com/in/davi-bernardesr/)
 
 ## Sobre
 
-Trabalho na Dhara Mobile como desenvolvedor full-stack, principalmente em back-end com Java e Spring Boot, e front-end com Angular.
+Trabalho na Dhara Mobile como desenvolvedor full-stack. Atuo no back-end, construindo APIs e integrações em Java/Spring Boot, e no front-end, com Angular e React. Participo do ciclo completo das aplicações, do desenho da solução até o deploy, e também cuido da manutenção e evolução de sistemas que já estão em produção, com usuários reais.
 
-Um dos sistemas que mantenho é uma plataforma de sorteios para rádios: a primeira versão foi ao ar em 2024/2025, e a v2, reescrita, está em produção desde 2026. Nos projetos pessoais mexo bastante com automação em Python.
+Nos projetos pessoais mexo bastante com automação em Python.
 
 ## Stack
 
