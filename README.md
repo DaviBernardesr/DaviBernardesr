@@ -1,78 +1,37 @@
-<h1 align="center">Davi Bernardes</h1>
+# Davi Bernardes
 
-<p align="center">
-  <b>Desenvolvedor Full-Stack</b> · Java • Spring Boot • Angular
-</p>
+Desenvolvedor full-stack, back-end em Java/Spring Boot e front em Angular. Sistemas de Informação pela UFV, Campus Rio Paranaíba.
 
-<p align="center">
-  Sistemas de Informação · UFV Campus Rio Paranaíba
-</p>
+📫 [davibernardesmoto@gmail.com](mailto:davibernardesmoto@gmail.com)
 
-<p align="center">
-  <a href="mailto:davibernardesmoto@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/DaviBernardesr">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+## Sobre
 
----
+Trabalho na Dhara Mobile como desenvolvedor full-stack, principalmente em back-end com Java e Spring Boot, e front-end com Angular.
 
-### Sobre
+Um dos sistemas que mantenho é uma plataforma de sorteios para rádios: a primeira versão foi ao ar em 2024/2025, e a v2, reescrita, está em produção desde 2026. Nos projetos pessoais mexo bastante com automação em Python.
 
-Desenvolvedor full-stack na **Dhara Mobile**, com foco em back-end em
-**Java/Spring Boot** e front em **Angular** — construindo APIs, integrações e
-sistemas que rodam em produção.
+## Stack
 
-Em produção, um sistema de sorteios para rádios; nos projetos pessoais,
-ferramentas de automação em Python.
+- **Back-end:** Java, Spring Boot, Node.js, Python
+- **Front-end:** Angular, React, TypeScript
+- **Dados / Infra:** PostgreSQL, MySQL, Docker
 
----
+## Projetos
 
-### Stack
+**[promos_promoter v2](https://github.com/DaviBernardesr/promos_promoter)** — sistema de gestão de promoções e sorteios para rádios, em produção desde 2026 em [sorteador.ebnsistemas.com](https://sorteador.ebnsistemas.com). Node.js, Express, TypeScript, Prisma, React, TailwindCSS, Docker.
 
-**Back-end**
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-</p>
+**[promos_promoter v1](https://github.com/DaviBernardesr/Sorteador-Online)** — primeira versão do sistema acima, em produção entre 2024 e 2025. HTML, CSS, JavaScript.
 
-**Front-end**
-<p>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-</p>
+**[music-downloader](https://github.com/DaviBernardesr/music-downloader)** — app desktop para baixar músicas do YouTube em MP3, com player e playlists. Python, yt-dlp, PyQt6.
 
-**Dados & Infra**
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-</p>
-
----
-
-### Projetos em destaque
-
-| Projeto | Descrição |
-|---|---|
-| [promos_promoter v2](https://github.com/DaviBernardesr/promos_promoter) ↗ [sorteador.ebnsistemas.com](https://sorteador.ebnsistemas.com) | Sistema de gestão de promoções e sorteios para rádios, **rodando em produção** · `Node.js` `Express` `TypeScript` `Prisma` `React` `TailwindCSS` `Docker` |
-| [promos_promoter v1](https://github.com/DaviBernardesr/Sorteador-Online) | Primeira versão do sistema, também entregue em produção · `HTML` `CSS` `JavaScript` |
-| [music-downloader](https://github.com/DaviBernardesr/music-downloader) | App desktop para baixar músicas do YouTube em MP3, com player e playlists · `Python` `yt-dlp` `PyQt6` |
-| [video-downloader](https://github.com/DaviBernardesr/video-downloader) | CLI para baixar vídeos do YouTube · `Python` `yt-dlp` |
+**[video-downloader](https://github.com/DaviBernardesr/video-downloader)** — CLI para baixar vídeos do YouTube. Python, yt-dlp.
 
 <details>
-<summary><b>Projetos acadêmicos</b></summary>
+<summary>Projetos acadêmicos</summary>
 
-| Projeto | Descrição |
-|---|---|
-| [PacMan](https://github.com/DaviBernardesr/PacMan) | Pac-Man com orientação a objetos · `C++` `OOP` |
-| [Controlador-Financeiro](https://github.com/DaviBernardesr/Controlador-Financeiro) | Gestão de débitos, créditos e saldo · `C++` |
-| [Projeto-de-Algoritmos](https://github.com/DaviBernardesr/Projeto-de-Algoritmos) | Comparação de algoritmos de ordenação · `C++` |
-| [Mini-Curso-ML-USP](https://github.com/DaviBernardesr/Mini-Curso-Marchine-Learning-USP) | Exercícios do minicurso de Machine Learning da USP · `Python` `scikit-learn` `pandas` |
+- **[PacMan](https://github.com/DaviBernardesr/PacMan)** — Pac-Man com orientação a objetos (C++)
+- **[Controlador-Financeiro](https://github.com/DaviBernardesr/Controlador-Financeiro)** — gestão de débitos, créditos e saldo (C++)
+- **[Projeto-de-Algoritmos](https://github.com/DaviBernardesr/Projeto-de-Algoritmos)** — comparação de algoritmos de ordenação (C++)
+- **[Mini-Curso-ML-USP](https://github.com/DaviBernardesr/Mini-Curso-Marchine-Learning-USP)** — exercícios do minicurso de Machine Learning da USP (Python, scikit-learn, pandas)
 
 </details>
