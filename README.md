@@ -1,6 +1,6 @@
 # Davi Bernardes
 
-Desenvolvedor full-stack, back-end em Java/Spring Boot e front em Angular. Sistemas de Informação pela UFV, Campus Rio Paranaíba.
+Desenvolvedor full-stack, back-end em Java/Spring Boot e front em Angular/React. Sistemas de Informação pela UFV, Campus Rio Paranaíba.
 
 📫 [davibernardesmoto@gmail.com](mailto:davibernardesmoto@gmail.com)
 
